@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | KASHUAL DAYS</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .contact-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 50px 20px;
+        text-align: left;
+      }
+      .contact-info h3 {
+        font-family: "Cinzel", serif;
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #333;
+        padding-bottom: 10px;
+        display: inline-block;
+      }
+      .contact-details p {
+        margin-bottom: 15px;
+        color: #ccc;
+        font-size: 0.95rem;
+      }
+      .contact-details strong {
+        color: #fff;
+        display: block;
+        margin-bottom: 5px;
+      }
+      .social-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #fff;
+        text-decoration: none;
+        border: 1px solid #fff;
+        padding: 10px 20px;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        transition: 0.3s;
+      }
+      .social-link:hover {
+        background: #fff;
+        color: #000;
+      }
+      @media (max-width: 768px) {
+        .contact-container {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="myNav" class="overlay">
+      <div class="overlay-header" onclick="closeNav()">
+        <span class="close-x">✕</span><span class="close-text">Close</span>
+      </div>
+      <div class="overlay-content">
+        <a href="index.html" class="menu-link">Home</a>
+        <a href="men.html" class="menu-link">Men</a>
+        <a href="women.html" class="menu-link">Women</a>
+        <a href="atelier.html" class="menu-link">About Us</a>
+        <a href="contact.html" class="menu-link">Contact</a>
+      </div>
+    </div>
+
+    <header class="sticky-header">
+      <div class="menu-trigger" onclick="openNav()">
+        <div class="hamburger-lines">
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+        </div>
+        <span class="menu-text">Menu</span>
+      </div>
+      <div class="logo"><a href="index.html">KASHUAL DAYS</a></div>
+      <div class="user-actions">
+        <a href="index.html" class="login-btn">Back Home</a>
+      </div>
+    </header>
+
+    <div class="page-header">
+      <h1>CLIENT SERVICES</h1>
+      <p>We are here to assist you.</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>VISIT US</h3>
+        <div class="contact-details">
+          <p>
+            <strong>KASHUAL DAYS HQ</strong><br />
+            SRP koil street,Thiru vi ka nagar<br />
+            Perambur chennai - 600011
+          </p>
+
+          <p>
+            <strong>BUSINESS HOURS</strong><br />
+            Mon - Sat: 10:00 AM - 7:00 PM<br />
+            Sun: Closed
+          </p>
+
+          <p>
+            <strong>CONTACT</strong><br />
+            Phone: +91 861 021 3033<br />
+            Email: hello@kashualdays.com
+          </p>
+        </div>
+
+        <br />
+        <h3>FOLLOW US</h3>
+        <p style="color: #888; font-size: 0.9rem; margin-bottom: 10px">
+          Stay updated with our latest drops.
+        </p>
+        <a
+          href="https://www.instagram.com/kashualdaysmenswear"
+          target="_blank"
+          class="social-link"
+        >
+          Instagram: @kashualdaysmenswear
+        </a>
+      </div>
+
+      <div class="contact-form-wrapper">
+        <h3>SEND A MESSAGE</h3>
+        <form
+          class="contact-form"
+          onsubmit="
+            event.preventDefault();
+            alert('Message Sent!');
+          "
+          style="display: flex; flex-direction: column; gap: 15px"
+        >
+          <input
+            type="text"
+            placeholder="Full Name"
+            required
+            style="
+              padding: 15px;
+              background: #111;
+              border: 1px solid #333;
+              color: #fff;
+            "
+          />
+          <input
+            type="email"
+            placeholder="Email Address"
+            required
+            style="
+              padding: 15px;
+              background: #111;
+              border: 1px solid #333;
+              color: #fff;
+            "
+          />
+          <select
+            style="
+              padding: 15px;
+              background: #111;
+              border: 1px solid #333;
+              color: #fff;
+              width: 100%;
+            "
+          >
+            <option>Subject: General Inquiry</option>
+            <option>Subject: Order Status</option>
+            <option>Subject: Wholesale</option>
+          </select>
+          <textarea
+            rows="4"
+            placeholder="Your Message"
+            required
+            style="
+              padding: 15px;
+              background: #111;
+              border: 1px solid #333;
+              color: #fff;
+              font-family: sans-serif;
+            "
+          ></textarea>
+          <button
+            type="submit"
+            style="
+              padding: 15px;
+              background: #fff;
+              border: none;
+              font-weight: bold;
+              cursor: pointer;
+            "
+          >
+            SEND INQUIRY
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div style="padding: 0 40px 60px 40px">
+      <h3
+        style="
+          text-align: center;
+          font-family: "Cinzel";
+          margin-bottom: 20px;
+        "
+      >
+        OUR LOCATION
+      </h3>
+      <iframe
+        src="https://maps.google.com/maps?q=SRP+koil+street,Thiru+vi+ka+nagar,Perambur+chennai+-+600011&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        width="100%"
+        height="400"
+        style="border: 0; filter: grayscale(100%) invert(92%) contrast(83%)"
+        allowfullscreen=""
+        loading="lazy"
+      >
+      </iframe>
+    </div>
+
+    <footer>
+      <p>© 2026 Kashual Days. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

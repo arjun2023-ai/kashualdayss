@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | KASHUAL DAYS</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Specific Styles for Login Page */
+      .login-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 80vh; /* Centers vertically */
+        background-color: #050505;
+      }
+      .login-box {
+        width: 100%;
+        max-width: 400px;
+        padding: 40px;
+        border: 1px solid #333;
+        text-align: center;
+        background-color: #000;
+      }
+      .login-box h2 {
+        font-family: "Cinzel", serif;
+        font-size: 2rem;
+        margin-bottom: 30px;
+        color: #fff;
+      }
+      .input-group {
+        margin-bottom: 20px;
+        text-align: left;
+      }
+      .input-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 0.8rem;
+        color: #ccc;
+        letter-spacing: 1px;
+      }
+      .input-group input {
+        width: 100%;
+        padding: 12px;
+        background: #111;
+        border: 1px solid #333;
+        color: #fff;
+        font-family: "Montserrat", sans-serif;
+        outline: none;
+        transition: 0.3s;
+      }
+      .input-group input:focus {
+        border-color: #fff;
+      }
+      .actions {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.8rem;
+        margin-bottom: 30px;
+        color: #888;
+      }
+      .actions a {
+        color: #ccc;
+        text-decoration: none;
+      }
+      .actions a:hover {
+        text-decoration: underline;
+      }
+      .submit-btn {
+        width: 100%;
+        padding: 15px;
+        background: #fff;
+        color: #000;
+        border: none;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .submit-btn:hover {
+        background: #ccc;
+      }
+      .create-account {
+        margin-top: 20px;
+        font-size: 0.8rem;
+        color: #666;
+      }
+      .create-account a {
+        color: #fff;
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="myNav" class="overlay">
+      <div class="overlay-header" onclick="closeNav()">
+        <span class="close-x">✕</span><span class="close-text">Close</span>
+      </div>
+      <div class="overlay-content">
+        <a href="index.html" class="menu-link">Home</a>
+        <a href="men.html" class="menu-link">Men</a>
+        <a href="women.html" class="menu-link">Women</a>
+        <a href="atelier.html" class="menu-link">About Us</a>
+        <a href="contact.html" class="menu-link">Contact</a>
+      </div>
+    </div>
+
+    <header class="sticky-header">
+      <div class="menu-trigger" onclick="openNav()">
+        <div class="hamburger-lines">
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+        </div>
+        <span class="menu-text">Menu</span>
+      </div>
+      <div class="logo"><a href="index.html">KASHUAL DAYS</a></div>
+      <div class="user-actions">
+        <a href="index.html" class="login-btn">Back Home</a>
+      </div>
+    </header>
+
+    <div class="login-wrapper">
+      <div class="login-box">
+        <h2>LOGIN</h2>
+
+        <form
+          onsubmit="
+            event.preventDefault();
+            window.location.href = 'index.html';
+          "
+        >
+          <div class="input-group">
+            <label>EMAIL</label>
+            <input type="email" required placeholder="Enter your email" />
+          </div>
+
+          <div class="input-group">
+            <label>PASSWORD</label>
+            <input type="password" required placeholder="Enter your password" />
+          </div>
+
+          <div class="actions">
+            <label><input type="checkbox" /> Remember me</label>
+            <a href="#">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="submit-btn">Sign In</button>
+        </form>
+
+        <div class="create-account">
+          <p>New to Kashual Days? <a href="#">Create an account</a></p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Kashual Days. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
